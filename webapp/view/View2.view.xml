@@ -1,0 +1,24 @@
+<mvc:View controllerName="app.project1.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true"
+    xmlns="sap.m">
+
+    <Page id="page2" title="Business Partner Details">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Text text="ID:" />
+                <Text text="{BusinessPartnerID}" />
+
+                <Text text="Name:" />
+                <Text text="{CompanyName}" />
+
+                <Text text="Email:" />
+                <Text text="{EmailAddress}" />
+
+                <Text text="Phone:" />
+                <Text text="{PhoneNumber}" />
+            </VBox>
+        </content>
+    </Page>
+
+</mvc:View>

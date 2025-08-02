@@ -1,0 +1,52 @@
+<mvc:View controllerName="app.project1.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc" displayBlock="true"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <content>
+        <!-- <Button id="idbtnview1" text="to View2" press="onPressToView2"></Button> -->
+           <Table
+           mode="SingleSelectMaster"
+  selectionChange="onRowSelect"
+        id="bpTable"
+        items="{
+          path: '/BusinessPartnerSet'
+        }"
+        inset="false"
+        headerText="Business Partners"
+        >
+        
+        <columns>
+          <Column>
+            <Text text="Business Partner ID"/>
+          </Column>
+          <Column>
+            <Text text="Company Name"/>
+          </Column>
+          <Column>
+            <Text text="Email"/>
+          </Column>
+          <Column>
+            <Text text="Phone"/>
+          </Column>
+          <Column>
+            <Text text="Currency"/>
+          </Column>
+        </columns>
+        
+        <items>
+          <ColumnListItem >
+            <cells>
+              <Text text="{BusinessPartnerID}"/>
+              <Text text="{CompanyName}"/>
+              <Text text="{EmailAddress}"/>
+              <Text text="{PhoneNumber}"/>
+              <Text text="{CurrencyCode}"/>
+            </cells>
+          </ColumnListItem>
+        </items>
+      </Table>
+        
+        </content>
+    </Page>
+
+</mvc:View>
