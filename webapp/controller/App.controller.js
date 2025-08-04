@@ -6,17 +6,16 @@ sap.ui.define(
       "use strict";
   
       return BaseController.extend("app.project1.controller.App", {
-        onInit: function() {
-          
+        onInit: function() {          
           const oStartupParams = this.getOwnerComponent().getComponentData()?.startupParameters;
           const oRouter = this.getOwnerComponent().getRouter();
-          if (oStartupParams?.BusinessPartnerID) {
-            const id = oStartupParams.BusinessPartnerID[0]; // Value is an array
-            oRouter.initialize(); // Ensure router is ready
-            oRouter.navTo("RouteView2", { BusinessPartnerID: id }, true);
-          } else {
-            oRouter.initialize(); // default flow
-          }
+            if (oStartupParams?.BusinessPartnerID) {
+              const id = oStartupParams.BusinessPartnerID[0];
+              oRouter.initialize(); 
+              oRouter.navTo("RouteView2", { BusinessPartnerID: id }, true);
+            } else {
+              oRouter.initialize(); // default flow
+            }
         }
       });
     }

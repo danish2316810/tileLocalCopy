@@ -21,24 +21,24 @@ sap.ui.define([
              * @override
              */
             init: function () {
-                // call the base component's init function
+                
                 UIComponent.prototype.init.apply(this, arguments);
 
-                // enable routing
+                
                 this.getRouter().initialize();
 
-                // set the device model
-                this.setModel(models.createDeviceModel(), "device");
-                const oStartupParams = this.getComponentData()?.startupParameters;
-      const oRouter = this.getRouter();
+                
+    //             this.setModel(models.createDeviceModel(), "device");
+    //             const oStartupParams = this.getComponentData()?.startupParameters;
+    //   const oRouter = this.getRouter();
 
-      if (oStartupParams?.BusinessPartnerID) {
-        const id = oStartupParams.BusinessPartnerID[0]; // Value is an array
-        oRouter.initialize(); // Ensure router is ready
-        oRouter.navTo("ObjectPage", { BusinessPartnerID: id }, true);
-      } else {
-        oRouter.initialize(); // default flow
-      }
+    //   if (oStartupParams?.BusinessPartnerID) {
+    //     const id = oStartupParams.BusinessPartnerID[0]; 
+    //     oRouter.initialize(); 
+    //     oRouter.navTo("ObjectPage", { BusinessPartnerID: id }, true);
+    //   } else {
+    //     oRouter.initialize(); 
+    //   }
             }
         });
     }
